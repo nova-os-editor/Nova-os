@@ -1,0 +1,14 @@
+NovaOS para iPhone (SwiftUI, iOS 16+)
+
+IMPORTANTE: o iOS nao permite trocar a tela inicial do sistema. Aqui o NovaOS e um app que abre em tela
+cheia com relogio, notas, favoritos, dock, gaveta com busca, painel de controles e 5 temas.
+A gaveta nao lista os apps instalados (o iOS nao deixa): usa atalhos editaveis na lista "catalogo".
+Nao existe Termux no iPhone.
+
+COM MAC: instale o Xcode, rode "brew install xcodegen && xcodegen" nesta pasta, abra NovaOS.xcodeproj,
+         escolha seu iPhone, ajuste o Team (Apple ID gratis) e clique Run.
+SO COM WINDOWS/CELULAR: suba a pasta para um repositorio no GitHub; a aba Actions gera o NovaOS.ipa
+         (Artifacts). Instale com Sideloadly ou AltStore usando seu Apple ID (vale 7 dias, depois reinstale).
+
+USO: deslize para cima = gaveta | para baixo = controles | segure o fundo = tema
+     na gaveta, segure um icone para fixar nos favoritos.
